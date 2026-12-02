@@ -1,0 +1,15 @@
+Cohort,Variable,N,Missing n,Role
+CHARLS,age,2881,0,Required complete at inclusion
+CHARLS,sex,2881,0,Required complete at inclusion
+CHARLS,creatinine,2881,0,Required complete at inclusion
+CHARLS,cystatin,2881,0,Required complete at inclusion
+CHARLS,aware,2881,0,Required complete at inclusion
+CHARLS,hypertension,2881,10,Not required by primary cross-sectional models
+CHARLS,diabetes,2881,18,Not required by primary cross-sectional models
+HRS,age,1120,—,Required complete at inclusion
+HRS,sex,1120,—,Required complete at inclusion
+HRS,creatinine,1120,—,Required complete at inclusion
+HRS,cystatin,1120,—,Required complete at inclusion
+HRS,aware,1120,—,Required complete at inclusion
+HRS,hypertension,1120,6,Not required by primary cross-sectional models
+HRS,diabetes,1120,—,Not required by primary cross-sectional models

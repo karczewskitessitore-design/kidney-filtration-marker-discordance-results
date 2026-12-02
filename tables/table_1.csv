@@ -1,0 +1,9 @@
+Cohort,Group,N,Reports,Self-report %,"Mean age, years","Median combined eGFR, mL/min/1.73 m²"
+CHARLS,Both ≥60,1530,95,6.2,70.83,85.92
+CHARLS,Cystatin-only low,1149,71,6.2,74.06,65.49
+CHARLS,Creatinine-only low,15,0,0.0,72.87,63.57
+CHARLS,Both low,187,23,12.3,76.42,43.74
+HRS,Both ≥60,486,8,1.6,72.25,83.52
+HRS,Cystatin-only low,354,17,4.8,77.06,62.77
+HRS,Creatinine-only low,15,—,—,74.73,63.24
+HRS,Both low,265,80,30.2,78.12,42.59

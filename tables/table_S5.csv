@@ -1,0 +1,7 @@
+Sample,Specification,n,Reports,"Difference, pp","95% interval, pp",Valid fits
+Full,Age and sex,1336,94,-7.02,-12.49 to -2.18,2000/2000
+Full,Linear,1336,94,-0.10,-5.73 to 3.76,2000/2000
+Full,Spline,1336,94,-0.45,-6.97 to 3.34,2000/2000
+Band,Age and sex,385,30,-0.84,-7.74 to 4.96,2000/2000
+Band,Linear,385,30,-2.35,-12.51 to 4.77,2000/2000
+Band,Spline,385,30,-4.06,-14.22 to 3.66,2000/2000

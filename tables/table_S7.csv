@@ -1,0 +1,6 @@
+Group report-total scenario,"Lower bound, pp","Upper bound, pp"
+Observed,-26.30,-0.77
+Cystatin-only +1,-25.73,0.71
+Cystatin-only -1,-26.87,-2.24
+Both-low +1,-27.89,-1.35
+Both-low -1,-24.71,-0.18
